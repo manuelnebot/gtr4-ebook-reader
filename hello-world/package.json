@@ -1,0 +1,14 @@
+{
+    "name": "hello-world",
+    "version": "1.0.0",
+    "description": "Zepp OS Hello World App",
+    "main": "app.js",
+    "scripts": {
+        "dev": "zeus dev",
+        "build": "zeus build"
+    },
+    "dependencies": {},
+    "devDependencies": {
+        "@zeppos/device-types": "^3.0.0"
+    }
+}

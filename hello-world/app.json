@@ -1,0 +1,47 @@
+{
+    "configVersion": "v2",
+    "app": {
+        "appType": "app",
+        "appId": 1002030,
+        "appName": "HelloWorld",
+        "icon": "icon.png",
+        "vender": "User",
+        "description": "Hello World App",
+        "version": {
+            "code": 1,
+            "name": "1.0.0"
+        }
+    },
+    "permissions": [],
+    "runtime": {
+        "apiVersion": {
+            "compatible": "3.5.0",
+            "target": "3.5.0",
+            "minVersion": "3.5.0"
+        }
+    },
+    "targets": {
+        "gtr4": {
+            "module": {
+                "page": {
+                    "pages": [
+                        "page/index"
+                    ]
+                }
+            },
+            "platforms": [
+                {
+                    "name": "gtr4",
+                    "deviceSource": 7930112
+                }
+            ],
+            "designWidth": 466
+        }
+    },
+    "i18n": {
+        "en-US": {
+            "appName": "HelloWorld"
+        }
+    },
+    "defaultLanguage": "en-US"
+}
